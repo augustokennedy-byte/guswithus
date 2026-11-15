@@ -246,6 +246,8 @@ section{padding:92px 0}
 .programs{background:var(--cloud)}
 .program-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
 .program-grid .card-wide{grid-column:1/-1;background:linear-gradient(135deg,#E8F7EF,#EAF1FB);border:2px solid #22A95A}
+.program-grid .card-dev{grid-column:1/-1;border:2px dashed var(--blue)}
+.card-dev .dev-cta{font-weight:700;color:var(--blue)}
 .card{
   background:#fff;border-radius:var(--radius);padding:34px 30px;
   box-shadow:var(--shadow);border-top:5px solid var(--green);
@@ -761,6 +763,17 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
           <li>Career exploration and trade training</li>
           <li>Pathways to internships, certifications, and jobs</li>
         </ul>
+      </article>
+      <article class="card reveal card-dev">
+        <div class="icon" aria-hidden="true">🧠</div>
+        <span class="kicker">In development &middot; Launching with community support</span>
+        <h3>Wellness &amp; Mental Health</h3>
+        <p>Building the confidence, coping skills, and support systems young people need, led by LaRelle Gee, LMSW, our Director of Mental Health Programs. This program is in development, and we are raising funds now to launch it the right way.</p>
+        <ul>
+          <li>Workshops on stress, focus, and self-advocacy</li>
+          <li>Connections to licensed providers in the community</li>
+        </ul>
+        <p><a class="dev-cta" href="#donate">Help us launch it &rarr;</a></p>
       </article>
     </div>
   </div>
