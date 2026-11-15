@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-02",
+  "checked": "2026-11-15",
   "sections": [
     {
       "slug": "start",
@@ -188,7 +188,7 @@
         "jamaica",
         "queens"
       ],
-      "badge": "Right here in Jamaica",
+      "badge": "Right here in Queens",
       "name": "The River Fund New York",
       "what": "One of the biggest pantries in Queens. Families take home roughly 100 pounds of produce, protein and staples. Bring bags or a cart.",
       "addr": "89-11 Lefferts Blvd, Richmond Hill, NY 11418",
@@ -962,7 +962,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/dca/consumers/file-your-taxes.page",
+          "href": "https://www.nyc.gov/site/dca/talk-money/file-your-taxes.page",
           "label": "Book free tax prep",
           "external": true
         },
@@ -1103,14 +1103,14 @@
         "statenisland"
       ],
       "badge": null,
-      "name": "HRA Job Centers and SNAP Centers",
-      "what": "Where to go in person for Cash Assistance, SNAP and Medicaid if you cannot do it online. There are centers in every borough.",
+      "name": "HRA Benefits Access Centers",
+      "what": "Where to go in person for Cash Assistance, SNAP and Medicaid if you cannot do it online. The city now calls them Benefits Access Centers, and there are centers in every borough.",
       "addr": null,
       "note": null,
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/hra/locations/job-locations.page",
+          "href": "https://www.nyc.gov/site/hra/locations/job-locations-and-service-centers.page",
           "label": "Find a center",
           "external": true
         },
@@ -1121,7 +1121,7 @@
           "external": false
         }
       ],
-      "keywords": " money bills benefits broke income in person office snap center job center walk in"
+      "keywords": " money bills benefits broke income in person office snap center job center walk in benefits access center bac"
     },
     {
       "cat": "money",
@@ -1232,7 +1232,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://dol.ny.gov/unemployment/certify-weekly-unemployment-insurance-benefits",
+          "href": "https://dol.ny.gov/services/ui/pfg/certify",
           "label": "Certify now",
           "external": true
         }
@@ -1332,7 +1332,7 @@
       "name": "Queens Public Library — Adult Learning Centers",
       "what": "Free English classes, high school equivalency prep, computer classes and job search help. The Central Library in Jamaica has public computers you can use.",
       "addr": "Central Library, 89-11 Merrick Blvd, Jamaica, NY 11432",
-      "note": null,
+      "note": "Queens Public Library's website is down after a network outage. Branches are open as scheduled, and public computers are back at the Central Library in Jamaica. Call ahead to confirm programs.",
       "acts": [
         {
           "kind": "go",
@@ -1905,7 +1905,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://nyc-business.nyc.gov/nycbusiness/article/mwbe-certification",
+          "href": "https://www.nyc.gov/site/sbs/businesses/certify-with-the-city.page",
           "label": "Get certified",
           "external": true
         }
@@ -2023,7 +2023,7 @@
       "name": "Queens Public Library — homework help",
       "what": "Free tutoring and homework help, in person at branches and online. Also free books, computers and wifi.",
       "addr": null,
-      "note": null,
+      "note": "Queens Public Library's website is down after a network outage. Branches are open as scheduled, and public computers are back at the Central Library in Jamaica. Call ahead to confirm programs.",
       "acts": [
         {
           "kind": "go",
@@ -2798,15 +2798,15 @@
         "statenisland"
       ],
       "badge": null,
-      "name": "ActionNYC — free immigration legal help",
-      "what": "Free, safe, confidential immigration legal help through trusted community organizations and schools. You need an appointment.",
+      "name": "NYC Immigration Legal Support Hotline",
+      "what": "Free, safe, City-funded help finding a trusted immigration lawyer in the five boroughs. The hotline answers questions and points you to free legal help.",
       "addr": null,
-      "note": "Monday to Friday, 9am to 6pm. Or call 311 and say ActionNYC.",
+      "note": "Monday to Friday, 9am to 8pm. Saturday and Sunday, 9am to 5pm. Or call 311 and say \"Immigration Legal.\"",
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/actionnyc/index.page",
-          "label": "Learn more",
+          "href": "https://www.nyc.gov/site/immigrants/legal-resources/moia-immigration-legal-support-hotline.page",
+          "label": "Call or learn more",
           "external": true
         },
         {
@@ -2816,7 +2816,7 @@
           "external": false
         }
       ],
-      "keywords": " immigrant immigrants immigration undocumented immigration lawyer daca asylum green card citizenship free consultation"
+      "keywords": " immigrant immigrants immigration undocumented immigration lawyer daca asylum green card citizenship free consultation actionnyc hotline moia"
     },
     {
       "cat": "immigrants",
@@ -2877,7 +2877,7 @@
         "jamaica",
         "queens"
       ],
-      "badge": "Right here in Jamaica",
+      "badge": "Right here in Queens",
       "name": "Family Justice Center — Queens",
       "what": "The Queens center, in Kew Gardens. Walk in. You do not need a police report and you do not need to press charges.",
       "addr": "126-02 82nd Avenue, Kew Gardens, NY 11415",
@@ -2885,7 +2885,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/ocdv/programs/family-justice-centers.page",
+          "href": "https://www.nyc.gov/content/endgbv/pages/family-justice-centers",
           "label": "Center details",
           "external": true
         },
@@ -2912,7 +2912,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/ocdv/programs/family-justice-centers.page",
+          "href": "https://www.nyc.gov/content/endgbv/pages/family-justice-centers",
           "label": "Center details",
           "external": true
         },
@@ -2939,7 +2939,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/ocdv/programs/family-justice-centers.page",
+          "href": "https://www.nyc.gov/content/endgbv/pages/family-justice-centers",
           "label": "Center details",
           "external": true
         },
@@ -2966,7 +2966,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/ocdv/programs/family-justice-centers.page",
+          "href": "https://www.nyc.gov/content/endgbv/pages/family-justice-centers",
           "label": "Center details",
           "external": true
         },
@@ -2993,7 +2993,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/ocdv/programs/family-justice-centers.page",
+          "href": "https://www.nyc.gov/content/endgbv/pages/family-justice-centers",
           "label": "Center details",
           "external": true
         },
@@ -3115,7 +3115,7 @@
       "acts": [
         {
           "kind": "go",
-          "href": "https://www.nyc.gov/site/ocdv/programs/family-justice-centers.page",
+          "href": "https://www.nyc.gov/content/endgbv/pages/family-justice-centers",
           "label": "Find your center",
           "external": true
         }

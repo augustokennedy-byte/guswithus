@@ -560,9 +560,22 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
 
 <!-- ANNOUNCEMENT BAR -->
 <div class="bar" role="region" aria-label="Announcement">
-  <!-- Seasonal: winter coat drive. Swap back to the Zeffy line in March. -->
-  <strong>The GUS Winter Coat Drive is on.</strong> $50 puts a new coat on a young person in Queens. <a href="#donate">Donate a coat</a>
+  <!-- Seasonal: winter coat drive. Swap back to the Zeffy line in March.
+       Through Dec 1 2026 the line below switches to Giving Tuesday, Dec 2 to 31 to year-end giving,
+       then falls back to the coat drive line on its own. No-JS visitors always see the coat drive line. -->
+  <span id="bar-msg"><strong>The GUS Winter Coat Drive is on.</strong> $50 puts a new coat on a young person in Queens. <a href="#donate">Donate a coat</a></span>
 </div>
+<script>
+(function(){
+  var el=document.getElementById("bar-msg"); if(!el) return;
+  var now=new Date(), y=now.getFullYear(), m=now.getMonth(), d=now.getDate();
+  if(y===2026 && (m===10 || (m===11 && d===1))){
+    el.innerHTML='<strong>Giving Tuesday is December 1.</strong> Zeffy charges us 0% fees, so every dollar goes to coats for young people in Queens. <a href="#donate">Give on Giving Tuesday</a>';
+  } else if(y===2026 && m===11){
+    el.innerHTML='<strong>Give by December 31</strong> and your gift can count toward your 2026 taxes. $50 puts a new coat on a young person in Queens. <a href="#donate">Donate a coat</a>';
+  }
+})();
+</script>
 
 <!-- HEADER -->
 <header>
@@ -641,8 +654,8 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
     <div class="reveal"><b>75</b><span>In weekly programs</span></div>
     <div class="reveal"><b>250</b><span>Students reached in financial literacy</span></div>
     <div class="reveal"><b>25</b><span>Communities reached</span></div>
-    <div class="reveal"><b>400+</b><span>Hours of committed work</span></div>
-    <div class="reveal"><b>5</b><span>Programs &amp; services</span></div>
+    <div class="reveal"><b>400+</b><span>Hours of service</span></div>
+    <div class="reveal"><b>5</b><span>Core programs</span></div>
   </div>
 </div>
 
@@ -848,7 +861,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
             Venmo
           </a>
           <small>Venmo appears as a payment choice in PayPal checkout (mobile). Card, Apple&nbsp;Pay &amp; Google&nbsp;Pay are built into the form above — with 0% fees, it's the way every dollar reaches GUS.</small>
-          <small><strong>Every gift is tax-deductible.</strong> Whichever way you give, a tax receipt is emailed to you automatically — GUS is a registered 501(c)(3), EIN 39-2462364.</small>
+          <small><strong>Every gift is tax-deductible.</strong> Whichever way you give, a tax receipt is emailed to you automatically — GUS is a registered 501(c)(3), EIN 39-2462364. <span class="yearend">Gifts made by December 31 can count toward this year's taxes.</span></small>
         </div>
       </div>
     </div>
@@ -917,7 +930,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
       <div class="chips" aria-label="Founder credentials">
         <span class="chip">NYC DOE background</span>
         <span class="chip">Basketball · Golf · Floor hockey coach</span>
-        <span class="chip">Brooklyn &amp; Queens roots</span>
+        <span class="chip">New York City roots</span>
         <span class="chip">Citywide school partnerships</span>
       </div>
     </div>
@@ -1028,7 +1041,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
     <div class="foot-legal">
       <p style="flex-basis:100%;line-height:1.7"><strong style="color:#AEC3DF">GUS With Us</strong> is the operating name of GUS Growth Unity &amp; Success, Inc., a New York not-for-profit corporation and registered 501(c)(3) public charity. guswithus.org is the official website of GUS Growth Unity &amp; Success, Inc.</p>
       <p style="flex-basis:100%;line-height:1.7">175-61 Hillside Avenue, Suite 202, Jamaica, NY 11432 · <a href="tel:+17187755050" style="color:#AEC3DF">(718)&nbsp;775-5050</a> · <a href="mailto:info@guswithus.org" style="color:#AEC3DF">info@guswithus.org</a> · EIN 39-2462364</p>
-      <span>© 2026 GUS Growth Unity &amp; Success, Inc. All rights reserved.</span>
+      <span>© <span class="cy">2026</span> GUS Growth Unity &amp; Success, Inc. All rights reserved.</span>
       <span>Registered 501(c)(3) nonprofit · EIN 39-2462364 · Donations are tax-deductible as allowed by law · Tax receipts are emailed automatically for every gift.</span>
     </div>
   </div>
@@ -1090,5 +1103,6 @@ if (!prefersReduced && 'IntersectionObserver' in window) {
   document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
 }
 </script>
+<script>document.querySelectorAll(".cy").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
