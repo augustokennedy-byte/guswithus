@@ -209,6 +209,7 @@ header{
 .needhelp .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
 .needhelp h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin-bottom:10px}
 .needhelp p{color:var(--ink-soft);max-width:52em;margin:0}
+.needhelp p + p{margin-top:10px}
 .needhelp .btn{flex-shrink:0}
 @media (max-width:860px){.needhelp{padding:28px 0}.needhelp .btn{width:100%;justify-content:center}}
 .impact b{display:block;font-family:'Sora',sans-serif;font-size:clamp(2.2rem,4vw,3rem);font-weight:800;color:#7EE2A8}
@@ -388,7 +389,7 @@ section{padding:92px 0}
 
 /* other ways */
 .ways .card{border-top:none;text-align:left}
-.ways-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ways-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
 .ways .card h3{font-size:1.2rem}
 .ways .card p{color:var(--ink-soft);font-size:.97rem;margin-top:8px}
 .ways .card a{font-weight:700;display:inline-block;margin-top:14px;text-decoration:none}
@@ -507,7 +508,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
   "url": "https://www.guswithus.org/",
   "logo": "https://www.guswithus.org/assets/logo-512.png",
   "image": "https://www.guswithus.org/assets/og-image.png",
-  "description": "GUS Growth Unity & Success, Inc. is a 501(c)(3) public charity in Jamaica, Queens, New York. GUS serves young people ages 8 to 24 across Jamaica, South Jamaica, South Ozone Park and the Far Rockaways with four programs: clothing and basic essentials, K-12 academic support and mentorship, athletic development in basketball, golf and floor hockey, and vocational and career training.",
+  "description": "GUS Growth Unity & Success, Inc. is a 501(c)(3) public charity based in Jamaica, Queens, New York. Jamaica is the primary location. GUS serves young people ages 8 to 24 across all five boroughs of New York City with programs in financial literacy, clothing and basic essentials, K-12 academic support and mentorship, athletic development in basketball, golf and floor hockey, vocational and career training, and wellness and mental health (in development).",
   "email": "info@guswithus.org",
   "telephone": "+1-718-775-5050",
   "taxID": "39-2462364",
@@ -528,10 +529,13 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
     "jobTitle": "Founder & Executive Director"
   },
   "areaServed": [
-    { "@type": "Place", "name": "Jamaica, Queens, NY" },
-    { "@type": "Place", "name": "South Jamaica, Queens, NY" },
-    { "@type": "Place", "name": "South Ozone Park, Queens, NY" },
-    { "@type": "Place", "name": "Far Rockaway, Queens, NY" }
+    { "@type": "City", "name": "New York City, NY" },
+    { "@type": "Place", "name": "Manhattan, NY" },
+    { "@type": "Place", "name": "Brooklyn, NY" },
+    { "@type": "Place", "name": "Queens, NY" },
+    { "@type": "Place", "name": "The Bronx, NY" },
+    { "@type": "Place", "name": "Staten Island, NY" },
+    { "@type": "Place", "name": "Jamaica, Queens, NY" }
   ],
   "sameAs": [
     "https://www.instagram.com/gus.withus/",
@@ -542,10 +546,12 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
     "@type": "OfferCatalog",
     "name": "GUS Programs",
     "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Financial Literacy", "description": "Game-based financial education in earning, saving, spending, and pricing, including workshops in Jamaica, Queens and pilot programs in Brooklyn schools." } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Clothing & Basic Essentials", "description": "Free clothing, seasonal coat and uniform drives, hygiene kits and household essentials for youth and families." } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Academic Support & Mentorship", "description": "K-12 tutoring, homework help, leadership mentorship, and workshops in study skills and financial literacy." } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Athletic Development & Wellness", "description": "Organized youth basketball, golf and floor hockey, fitness clinics, and structured recreation." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vocational Training & Careers", "description": "Job readiness, resume and interview coaching, trade training, and pathways to internships and certifications." } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vocational Training & Careers", "description": "Job readiness, resume and interview coaching, trade training, and pathways to internships and certifications." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wellness & Mental Health", "description": "Workshops on stress, focus, and self-advocacy, and connections to licensed providers in the community. This program is in development." } }
     ]
   },
   "potentialAction": {
@@ -562,16 +568,19 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
 
 <!-- ANNOUNCEMENT BAR -->
 <div class="bar" role="region" aria-label="Announcement">
-  <!-- Seasonal: winter coat drive. Swap back to the Zeffy line in March.
-       Through Dec 1 2026 the line below switches to Giving Tuesday, Dec 2 to 31 to year-end giving,
-       then falls back to the coat drive line on its own. No-JS visitors always see the coat drive line. -->
-  <span id="bar-msg"><strong>The GUS Winter Coat Drive is on.</strong> $50 puts a new coat on a young person in Queens. <a href="#donate">Donate a coat</a></span>
+  <!-- Seasonal: Through Nov 19 2026 the default line and the first JS branch name the M.S. 358 pickup.
+       After November 19, 2026, remove those pickup details from the default line and from the Nov 1-19 JS branch.
+       From Nov 20 through Dec 1 2026, JS switches to Giving Tuesday; Dec 2 to 31 to year-end giving;
+       then it falls back to the default line. No-JS visitors always see the default line. -->
+  <span id="bar-msg"><strong>Coat pickup is Thursday, November 19, 3 to 6 PM at M.S. 358, 88-08 164th Street, Jamaica.</strong> $50 covers a new coat and shoes. <a href="#donate">Donate a coat</a> or <a href="mailto:info@guswithus.org?subject=Request help or referral">email us to refer a family</a>.</span>
 </div>
 <script>
 (function(){
   var el=document.getElementById("bar-msg"); if(!el) return;
   var now=new Date(), y=now.getFullYear(), m=now.getMonth(), d=now.getDate();
-  if(y===2026 && (m===10 || (m===11 && d===1))){
+  if(y===2026 && m===10 && d<=19){
+    el.innerHTML='<strong>Coat pickup is Thursday, November 19, 3 to 6 PM at M.S. 358, 88-08 164th Street, Jamaica.</strong> $50 covers a new coat and shoes. <a href="#donate">Donate a coat</a> or <a href="mailto:info@guswithus.org?subject=Request help or referral">email us to refer a family</a>.';
+  } else if(y===2026 && (m===10 || (m===11 && d===1))){
     el.innerHTML='<strong>Giving Tuesday is December 1.</strong> Zeffy charges us 0% fees, so every dollar goes to coats for young people in Queens. <a href="#donate">Give on Giving Tuesday</a>';
   } else if(y===2026 && m===11){
     el.innerHTML='<strong>Give by December 31</strong> and your gift can count toward your 2026 taxes. $50 puts a new coat on a young person in Queens. <a href="#donate">Donate a coat</a>';
@@ -597,7 +606,8 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
         <li><a href="#stories">Stories</a></li>
         <li><a href="#founder">Founder</a></li>
         <li><a href="#get-involved">Get Involved</a></li>
-        <li><a class="btn btn-green" href="#donate">Donate — 0% fees</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a class="btn btn-green" href="#donate">Donate, 0% fees</a></li>
       </ul>
     </nav>
     <a class="btn btn-green btn-desktop" href="#donate">Donate</a>
@@ -611,11 +621,12 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">501(c)(3) Nonprofit · Jamaica, Queens, NYC</span>
+      <span class="eyebrow">501(c)(3) nonprofit. Based in Jamaica, Queens. Serving all of New York City.</span>
       <h1 id="hero-h">Where <span class="u-green">potential</span> meets <span class="u-blue">purpose.</span></h1>
       <p class="lede">
         GUS puts coats on backs, tutors beside students, coaches on courts, and career skills
-        within reach — so no young person in our community grows up without someone in their corner.
+        within reach, so no young person in New York City grows up without someone in their corner.
+        Jamaica, Queens is our home base and primary location, and we are building partnerships across all five boroughs.
       </p>
       <div class="hero-ctas">
         <a class="btn btn-primary btn-lg" href="#donate">Give today — every dollar goes to work</a>
@@ -668,6 +679,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
       <span class="eyebrow">Free &middot; Open to everyone</span>
       <h2 id="needhelp-h">Need help right now? Start at The GUS Resource Center.</h2>
       <p>Food, rent, shelter, cash assistance, unemployment, a job, a lawyer, free taxes, programs for your kids, money to start a business. Free links and phone numbers for Jamaica, Queens and all five boroughs. No account needed.</p>
+      <p>We serve families in English and Spanish. También hablamos español. Email or call us in whichever language is easier.</p>
     </div>
     <a class="btn btn-green" href="/resources/">Open the Resource Center</a>
   </div>
@@ -727,7 +739,8 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
           <li>Free clothing for youth and families in need</li>
           <li>Seasonal drives: school uniforms, coats, shoes</li>
           <li>Backpacks for 250 families at the NYC Health + Hospitals/Queens Back-to-School event, September 2026</li>
-          <li>Winter coats for MS 358, JHS 217, 15 homeless shelters in Queens and NYC Health + Hospitals/Queens</li>
+          <!-- Seasonal: M.S. 358 pickup details. Remove or replace the date after November 19, 2026. -->
+          <li>Winter coats this season at M.S. 358 in Jamaica (pickup Thursday, November 19, 3 to 6 PM, 88-08 164th Street), at JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. Clinics and schools can refer a family by emailing info@guswithus.org.</li>
           <li>Hygiene kits and essential household items</li>
         </ul>
       </article>
@@ -801,10 +814,11 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
 <section class="donate" id="donate" aria-labelledby="donate-h">
   <div class="wrap">
     <div class="section-head reveal">
-      <!-- Seasonal: matches the Ad Grant "Support GUS" keywords ("donate winter coats nyc", "donate to youth nonprofit nyc"). Revisit in March. -->
+      <!-- Seasonal: matches the Ad Grant "Support GUS" keywords ("donate winter coats nyc", "donate to youth nonprofit nyc"). Revisit in March.
+           M.S. 358 pickup details: remove or replace the date after November 19, 2026. -->
       <span class="eyebrow">Winter Coat Drive</span>
-      <h2 id="donate-h">Donate winter coats to kids and families in Queens.</h2>
-      <p>This winter GUS is putting coats on young people at MS 358 and JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. $50 covers a new coat and shoes for one person. We fundraise on Zeffy, which charges us nothing, so 100% of your gift goes to the drive.</p>
+      <h2 id="donate-h">Donate a winter coat. Help a kid or family in New York City.</h2>
+      <p>This winter GUS is putting coats on young people at M.S. 358 in Jamaica, at JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. Our next public pickup is Thursday, November 19, from 3 to 6 PM at M.S. 358, 88-08 164th Street, Jamaica, NY 11432. Schools, clinics, and community partners can refer a family, and families can also write us to ask about a coat. Email <a href="mailto:info@guswithus.org?subject=Request help or referral" style="color:#fff;text-decoration:underline">info@guswithus.org</a> or call <a href="tel:+17187755050" style="color:#fff;text-decoration:underline">(718) 775-5050</a>. $50 covers a new coat and shoes for one person. We fundraise on Zeffy, which charges us nothing, so 100% of your gift goes to the drive.</p>
     </div>
     <div class="donate-grid">
       <div class="reveal">
@@ -967,7 +981,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
       <article class="card reveal">
         <div class="icon" aria-hidden="true">🤝</div>
         <h3>Partner or sponsor</h3>
-        <p>Schools, businesses, and brands: partner with GUS to reach the courts, classrooms, and communities of NYC — with quarterly impact reporting.</p>
+        <p>Schools, clinics, houses of worship, and businesses: partner with GUS to reach classrooms, courts, and communities across New York City. We already work with schools such as M.S. 358 in Jamaica, and referral partners are sending families to our coat pickup. We report back every quarter.</p>
         <a href="mailto:info@guswithus.org?subject=Partnership inquiry">Start a conversation</a>
       </article>
       <article class="card reveal">
@@ -976,7 +990,14 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
         <p>Coats, sneakers, school supplies, and sports gear go directly to families through our basic-essentials program.</p>
         <a href="mailto:info@guswithus.org?subject=Goods donation">Arrange a drop-off</a>
       </article>
+      <article class="card reveal">
+        <div class="icon" aria-hidden="true">💌</div>
+        <h3>Request help or refer a family</h3>
+        <p>Need a coat, school supplies, or a program for a young person? Or are you a counselor or clinic referring someone? Email us with the person's first name, the size or need if you know it, and the best way to reach you. We will write back.</p>
+        <a href="mailto:info@guswithus.org?subject=Request help or referral">Email GUS for help</a>
+      </article>
     </div>
+    <p class="reveal" style="margin-top:22px;color:var(--ink-soft);text-align:center">We serve families in English and Spanish. También hablamos español. Email or call us in whichever language is easier.</p>
   </div>
 </section>
 
