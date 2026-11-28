@@ -426,6 +426,15 @@ footer.site{background:#071B33;color:#AEC3DF;padding:64px 0 34px;font-size:.95re
 }
 .socials a:hover{background:var(--green);color:#08341C;transform:translateY(-2px)}
 
+/* Recent Stories card */
+.recent-stories{background:var(--cloud)}
+.story-card{display:grid;grid-template-columns:1fr 1fr;max-width:920px;margin:0 auto;background:#fff;border:1px solid #E5EBF3;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(11,36,71,.08)}
+.story-card picture,.story-card img{display:block;width:100%;height:100%}
+.story-card img{object-fit:cover;aspect-ratio:4/3}
+.story-card .story-body{padding:28px 30px;display:flex;flex-direction:column;justify-content:center;gap:12px;border-top:4px solid var(--green)}
+.story-card .story-body p{margin:0;color:var(--ink);font-size:1.05rem}
+.story-card .story-body a{display:inline-block;min-height:44px;padding:10px 0;font-weight:700;color:var(--blue)}
+@media (max-width:760px){.story-card{grid-template-columns:1fr}}
 /* reveal animation */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
@@ -568,19 +577,16 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
 
 <!-- ANNOUNCEMENT BAR -->
 <div class="bar" role="region" aria-label="Announcement">
-  <!-- Seasonal: Through Nov 19 2026 the default line and the first JS branch name the M.S. 358 pickup.
-       After November 19, 2026, remove those pickup details from the default line and from the Nov 1-19 JS branch.
-       From Nov 20 through Dec 1 2026, JS switches to Giving Tuesday; Dec 2 to 31 to year-end giving;
-       then it falls back to the default line. No-JS visitors always see the default line. -->
-  <span id="bar-msg"><strong>Coat pickup is Thursday, November 19, 3 to 6 PM at M.S. 358, 88-08 164th Street, Jamaica.</strong> $50 covers a new coat and shoes. <a href="#donate">Donate a coat</a> or <a href="mailto:info@guswithus.org?subject=Request help or referral">email us to refer a family</a>.</span>
+  <!-- Seasonal: The default line is the Giving Tuesday ask, which no-JS visitors see.
+       Through Dec 1 2026, JS shows Giving Tuesday; Dec 2 to 31 shows year-end giving;
+       after that, update the default line. Do not add event dates here once they pass. -->
+  <span id="bar-msg"><strong>Giving Tuesday is December 1.</strong> Zeffy charges us 0% fees, so every dollar goes to coats for young people in Queens. <a href="#donate">Give on Giving Tuesday</a></span>
 </div>
 <script>
 (function(){
   var el=document.getElementById("bar-msg"); if(!el) return;
   var now=new Date(), y=now.getFullYear(), m=now.getMonth(), d=now.getDate();
-  if(y===2026 && m===10 && d<=19){
-    el.innerHTML='<strong>Coat pickup is Thursday, November 19, 3 to 6 PM at M.S. 358, 88-08 164th Street, Jamaica.</strong> $50 covers a new coat and shoes. <a href="#donate">Donate a coat</a> or <a href="mailto:info@guswithus.org?subject=Request help or referral">email us to refer a family</a>.';
-  } else if(y===2026 && (m===10 || (m===11 && d===1))){
+  if(y===2026 && (m===10 || (m===11 && d===1))){
     el.innerHTML='<strong>Giving Tuesday is December 1.</strong> Zeffy charges us 0% fees, so every dollar goes to coats for young people in Queens. <a href="#donate">Give on Giving Tuesday</a>';
   } else if(y===2026 && m===11){
     el.innerHTML='<strong>Give by December 31</strong> and your gift can count toward your 2026 taxes. $50 puts a new coat on a young person in Queens. <a href="#donate">Donate a coat</a>';
@@ -739,8 +745,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
           <li>Free clothing for youth and families in need</li>
           <li>Seasonal drives: school uniforms, coats, shoes</li>
           <li>Backpacks for 250 families at the NYC Health + Hospitals/Queens Back-to-School event, September 2026</li>
-          <!-- Seasonal: M.S. 358 pickup details. Remove or replace the date after November 19, 2026. -->
-          <li>Winter coats this season at M.S. 358 in Jamaica (pickup Thursday, November 19, 3 to 6 PM, 88-08 164th Street), at JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. Clinics and schools can refer a family by emailing info@guswithus.org.</li>
+          <li>Winter coats this season at M.S. 358 in Jamaica, at JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. Clinics and schools can refer a family by emailing info@guswithus.org.</li>
           <li>Hygiene kits and essential household items</li>
         </ul>
       </article>
@@ -810,15 +815,35 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
   </div>
 </section>
 
+<!-- ================= RECENT STORIES ================= -->
+<section class="recent-stories" id="recent-stories" aria-labelledby="recent-stories-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">From the community</span>
+      <h2 id="recent-stories-h">Recent Stories</h2>
+    </div>
+    <article class="story-card reveal">
+      <picture>
+        <source srcset="/assets/photos/ms-358-flea-market/01-volunteer.webp" type="image/webp">
+        <img src="/assets/photos/ms-358-flea-market/01-volunteer.jpg" alt="A GUS volunteer in a blue GUS shirt stands behind a table of folded sweatshirts and joggers in a school gym." width="1600" height="1200" loading="lazy">
+      </picture>
+      <div class="story-body">
+        <p>Families poured into M.S. 358 for warm coats and clothes. <a href="/stories/ms-358-community-flea-market/">Read the story.</a></p>
+        <p lang="es">Familias llenaron M.S. 358 para recibir abrigos y ropa. <a href="/stories/ms-358-community-flea-market/">Lee la historia.</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- ================= DONATE ================= -->
 <section class="donate" id="donate" aria-labelledby="donate-h">
   <div class="wrap">
     <div class="section-head reveal">
       <!-- Seasonal: matches the Ad Grant "Support GUS" keywords ("donate winter coats nyc", "donate to youth nonprofit nyc"). Revisit in March.
-           M.S. 358 pickup details: remove or replace the date after November 19, 2026. -->
+           Do not list dated pickups here once they pass. -->
       <span class="eyebrow">Winter Coat Drive</span>
       <h2 id="donate-h">Donate a winter coat. Help a kid or family in New York City.</h2>
-      <p>This winter GUS is putting coats on young people at M.S. 358 in Jamaica, at JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. Our next public pickup is Thursday, November 19, from 3 to 6 PM at M.S. 358, 88-08 164th Street, Jamaica, NY 11432. Schools, clinics, and community partners can refer a family, and families can also write us to ask about a coat. Email <a href="mailto:info@guswithus.org?subject=Request help or referral" style="color:#fff;text-decoration:underline">info@guswithus.org</a> or call <a href="tel:+17187755050" style="color:#fff;text-decoration:underline">(718) 775-5050</a>. $50 covers a new coat and shoes for one person. We fundraise on Zeffy, which charges us nothing, so 100% of your gift goes to the drive.</p>
+      <p>This winter GUS is putting coats on young people at M.S. 358 in Jamaica, at JHS 217, in 15 homeless shelters across Queens, and at NYC Health + Hospitals/Queens. Schools, clinics, and community partners can refer a family, and families can also write us to ask about a coat. Email <a href="mailto:info@guswithus.org?subject=Request help or referral" style="color:#fff;text-decoration:underline">info@guswithus.org</a> or call <a href="tel:+17187755050" style="color:#fff;text-decoration:underline">(718) 775-5050</a>. $50 covers a new coat and shoes for one person. We fundraise on Zeffy, which charges us nothing, so 100% of your gift goes to the drive.</p>
     </div>
     <div class="donate-grid">
       <div class="reveal">
@@ -981,7 +1006,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
       <article class="card reveal">
         <div class="icon" aria-hidden="true">🤝</div>
         <h3>Partner or sponsor</h3>
-        <p>Schools, clinics, houses of worship, and businesses: partner with GUS to reach classrooms, courts, and communities across New York City. We already work with schools such as M.S. 358 in Jamaica, and referral partners are sending families to our coat pickup. We report back every quarter.</p>
+        <p>Schools, clinics, houses of worship, and businesses: partner with GUS to reach classrooms, courts, and communities across New York City. We already work with schools such as M.S. 358 in Jamaica, and referral partners are sending families to our coat drive. We report back every quarter.</p>
         <a href="mailto:info@guswithus.org?subject=Partnership inquiry">Start a conversation</a>
       </article>
       <article class="card reveal">
@@ -1049,6 +1074,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
           <li><a href="/privacy/">Privacy Policy</a></li>
           <li><a href="/accessibility/">Accessibility</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/about/#equal-opportunity">Equal Opportunity Statement</a></li>
           <li><a href="#donate">Donate</a></li>
         </ul>
       </div>
