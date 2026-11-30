@@ -2,4 +2,47 @@ User-agent: *
 Allow: /
 Disallow: /_tools/
 
+# AI search and assistant crawlers are welcome. Named groups repeat the
+# Disallow rule, because a bot that matches a named group may ignore *.
+
+User-agent: GPTBot
+Allow: /
+Disallow: /_tools/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_tools/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /_tools/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /_tools/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /_tools/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /_tools/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /_tools/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /_tools/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /_tools/
+
+User-agent: Applebot
+Allow: /
+Disallow: /_tools/
+
 Sitemap: https://www.guswithus.org/sitemap.xml

@@ -513,11 +513,17 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
   "@type": "NGO",
   "@id": "https://www.guswithus.org/#organization",
   "name": "GUS Growth Unity & Success, Inc.",
-  "alternateName": ["GUS With Us", "GUS"],
+  "legalName": "GUS Growth Unity & Success, Inc.",
+  "alternateName": [
+    "GUS",
+    "GUS With Us",
+    "GUS GROWTH UNITY & SUCCESS"
+  ],
   "url": "https://www.guswithus.org/",
   "logo": "https://www.guswithus.org/assets/logo-512.png",
   "image": "https://www.guswithus.org/assets/og-image.png",
-  "description": "GUS Growth Unity & Success, Inc. is a 501(c)(3) public charity based in Jamaica, Queens, New York. Jamaica is the primary location. GUS serves young people ages 8 to 24 across all five boroughs of New York City with programs in financial literacy, clothing and basic essentials, K-12 academic support and mentorship, athletic development in basketball, golf and floor hockey, vocational and career training, and wellness and mental health (in development).",
+  "description": "GUS Growth Unity & Success, Inc. is a 501(c)(3) public charity based in Jamaica, Queens, New York. Jamaica is the primary location. GUS serves young people ages 8 to 24 across all five boroughs of New York City with programs in financial literacy, clothing and basic essentials, K to 12 academic support and mentorship, athletic development in basketball, golf and floor hockey, vocational and career training, and wellness and mental health (in development).",
+  "slogan": "Where potential meets purpose.",
   "email": "info@guswithus.org",
   "telephone": "+1-718-775-5050",
   "taxID": "39-2462364",
@@ -531,6 +537,17 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
     "postalCode": "11432",
     "addressCountry": "US"
   },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "info@guswithus.org",
+    "telephone": "+1-718-775-5050",
+    "areaServed": "US-NY",
+    "availableLanguage": [
+      "English",
+      "Spanish"
+    ]
+  },
   "founder": {
     "@type": "Person",
     "name": "Augusto Kennedy",
@@ -538,34 +555,104 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
     "jobTitle": "Founder & Executive Director"
   },
   "areaServed": [
-    { "@type": "City", "name": "New York City, NY" },
-    { "@type": "Place", "name": "Manhattan, NY" },
-    { "@type": "Place", "name": "Brooklyn, NY" },
-    { "@type": "Place", "name": "Queens, NY" },
-    { "@type": "Place", "name": "The Bronx, NY" },
-    { "@type": "Place", "name": "Staten Island, NY" },
-    { "@type": "Place", "name": "Jamaica, Queens, NY" }
+    {
+      "@type": "City",
+      "name": "New York City, NY"
+    },
+    {
+      "@type": "Place",
+      "name": "Manhattan, NY"
+    },
+    {
+      "@type": "Place",
+      "name": "Brooklyn, NY"
+    },
+    {
+      "@type": "Place",
+      "name": "Queens, NY"
+    },
+    {
+      "@type": "Place",
+      "name": "The Bronx, NY"
+    },
+    {
+      "@type": "Place",
+      "name": "Staten Island, NY"
+    },
+    {
+      "@type": "Place",
+      "name": "Jamaica, Queens, NY"
+    }
   ],
   "sameAs": [
     "https://www.instagram.com/gus.withus/",
     "https://www.tiktok.com/@gus.withus",
-    "https://x.com/guswithus"
+    "https://x.com/guswithus",
+    "https://www.linkedin.com/company/gus-growth-unity-success",
+    "https://www.youtube.com/@guswithus",
+    "https://www.guidestar.org/profile/39-2462364",
+    "https://www.charitynavigator.org/ein/392462364"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "GUS Programs",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Financial Literacy", "description": "Game-based financial education in earning, saving, spending, and pricing, including workshops in Jamaica, Queens and pilot programs in Brooklyn schools." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Clothing & Basic Essentials", "description": "Free clothing, seasonal coat and uniform drives, hygiene kits and household essentials for youth and families." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Academic Support & Mentorship", "description": "K-12 tutoring, homework help, leadership mentorship, and workshops in study skills and financial literacy." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Athletic Development & Wellness", "description": "Organized youth basketball, golf and floor hockey, fitness clinics, and structured recreation." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vocational Training & Careers", "description": "Job readiness, resume and interview coaching, trade training, and pathways to internships and certifications." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wellness & Mental Health", "description": "Workshops on stress, focus, and self-advocacy, and connections to licensed providers in the community. This program is in development." } }
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Financial Literacy",
+          "description": "Game-based financial education in earning, saving, spending, and pricing, including workshops in Jamaica, Queens and pilot programs in Brooklyn schools."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Clothing & Basic Essentials",
+          "description": "Free clothing, seasonal coat and uniform drives, hygiene kits and household essentials for youth and families."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Academic Support & Mentorship",
+          "description": "K to 12 tutoring, homework help, leadership mentorship, and workshops in study skills and financial literacy."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Athletic Development & Wellness",
+          "description": "Organized youth basketball, golf and floor hockey, fitness clinics, and structured recreation."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Vocational Training & Careers",
+          "description": "Job readiness, resume and interview coaching, trade training, and pathways to internships and certifications."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Wellness & Mental Health",
+          "description": "Workshops on stress, focus, and self-advocacy, and connections to licensed providers in the community. This program is in development."
+        }
+      }
     ]
   },
   "potentialAction": {
     "@type": "DonateAction",
-    "target": "https://www.zeffy.com/en-US/donation-form/support-gus-empowering-nyc-youth"
+    "target": "https://www.zeffy.com/en-US/donation-form/support-gus-empowering-nyc-youth",
+    "recipient": {
+      "@id": "https://www.guswithus.org/#organization"
+    }
   }
 }
 </script>
@@ -1074,6 +1161,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
           <li><a href="/privacy/">Privacy Policy</a></li>
           <li><a href="/accessibility/">Accessibility</a></li>
           <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/faq/">FAQ</a></li>
           <li><a href="/about/#equal-opportunity">Equal Opportunity Statement</a></li>
           <li><a href="#donate">Donate</a></li>
         </ul>
