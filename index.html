@@ -333,6 +333,25 @@ section{padding:92px 0}
 .alt-btn:hover{transform:translateY(-2px);border-color:#fff;background:rgba(255,255,255,.16)}
 .alt-pay small{flex-basis:100%;color:var(--blue-tint);font-size:.8rem}
 @media (max-width:860px){.alt-btn{flex:1 1 40%;justify-content:center}}
+/* Donor-advised fund (DAF) card */
+.daf-card{
+  margin-top:22px;background:#fff;color:var(--ink);border-radius:22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);padding:28px 30px;
+}
+.daf-card h3,.daf-card h4{color:var(--blue-ink);font-family:'Sora',sans-serif;line-height:1.25}
+.daf-card h3{font-size:1.3rem;margin:0 0 10px}
+.daf-card h4{font-size:1.1rem;margin:22px 0 8px}
+.daf-card p{color:var(--ink-soft);font-size:.95rem;line-height:1.6;margin:0 0 12px}
+.daf-card a{color:var(--blue-ink);font-weight:600;overflow-wrap:anywhere}
+.daf-card .daf-details{list-style:none;margin:0 0 14px;padding:14px 16px;background:var(--blue-tint);border-radius:14px;font-size:.92rem;color:var(--ink)}
+.daf-card .daf-details li{margin:0 0 6px;overflow-wrap:anywhere}
+.daf-card .daf-details li:last-child{margin-bottom:0}
+.daf-widget{display:flex;justify-content:center;min-height:273px;margin:16px 0 6px}
+.daf-es{margin-top:20px;border-top:1px solid #E5EBF3;padding-top:16px}
+.daf-es summary{cursor:pointer;font-family:'Sora',sans-serif;font-weight:700;color:var(--blue-ink);font-size:1.05rem}
+.daf-es summary:focus-visible{outline:3px solid var(--blue-ink);outline-offset:3px;border-radius:6px}
+.daf-es[open] summary{margin-bottom:12px}
+@media (max-width:860px){.daf-card{padding:22px 18px;border-radius:18px}}
 
 /* stories */
 .stories{background:var(--paper)}
@@ -955,7 +974,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
         <p class="fee-note">
           <b>Why Zeffy?</b> Typical platforms take 3–8% of every donation. Zeffy takes <b>$0</b> —
           so a $100 gift means $100 for our kids. Your donation is tax-deductible; you'll receive
-          a receipt instantly by email.
+          a receipt instantly by email. Gifts through a donor-advised fund get a thank you letter from GUS instead of a tax receipt, because the fund sponsor provides the receipt.
         </p>
       </div>
 
@@ -975,6 +994,40 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
           <p class="zeffy-fallback">
             Form not loading? <a href="https://www.zeffy.com/en-US/donation-form/support-gus-empowering-nyc-youth" target="_blank" rel="noopener noreferrer">Open the secure donation page in a new tab</a>.
           </p>
+        </div>
+        <div class="daf-card" id="daf">
+          <h3>Give through your donor-advised fund</h3>
+          <p>If you have a donor-advised fund, you can recommend a grant to GUS Growth Unity &amp; Success, Inc. It is a simple way to help young people and families in Queens.</p>
+          <p>Use these details when you recommend the grant:</p>
+          <ul class="daf-details">
+            <li>Legal name: GUS Growth Unity &amp; Success, Inc.</li>
+            <li>EIN: 39-2462364</li>
+            <li>Mailing address for checks: GUS Growth Unity &amp; Success, Inc., 175-61 Hillside Ave, Suite 202, PMB 1005, Jamaica, NY 11432</li>
+            <li>Suggested memo: General operating support, or the program you choose</li>
+          </ul>
+          <p>Log in with your DAF sponsor, such as Fidelity Charitable, Schwab Charitable (now DAFgiving360), Vanguard Charitable, or another sponsor you use. Search for us by our EIN, then recommend the grant. Please include PMB 1005 on mailed checks so your gift reaches us quickly.</p>
+          <p>After you submit the recommendation, please email us at <a href="mailto:info@guswithus.org">info@guswithus.org</a> so we can watch for your grant and thank you. If your gift is for a specific program, tell us in that email. Donor-advised fund grants receive a thank you letter, not a tax receipt, because your sponsor already provided the receipt when you contributed to the fund. DAF grants cannot be used for event tickets, dinners, raffles, or memberships with benefits.</p>
+          <p>On our donation form, for a one time gift of $1,000 or more, you can also choose "Donor-advised fund (DAF)" as the payment method. That option is free for GUS. Checks by mail work for any amount.</p>
+          <h4>Give in one click with DAF Direct</h4>
+          <p>If your fund is with Fidelity Charitable, DAFgiving360, or BNY Mellon Charitable Gift Fund, you can use the button below to recommend a grant to GUS Growth Unity &amp; Success, Inc. without leaving this page. Your sponsor reviews and sends the grant, and 100% of an approved grant comes to GUS.</p>
+          <div class="daf-widget"><script type = "text/javascript">_dafdirect_settings="392462364_1111_f5f0760c-f417-4b7e-94ec-8a9e30539e8e"</script><script type = "text/javascript" src = "https://www.dafdirect.org/ddirect/dafdirect4.js"></script></div>
+          <details class="daf-es" lang="es">
+            <summary>Done a trav&eacute;s de su fondo asesorado por el donante</summary>
+            <p>Si tiene un fondo asesorado por el donante (DAF), puede recomendar una donaci&oacute;n a GUS Growth Unity &amp; Success, Inc. Es una forma sencilla de apoyar a los j&oacute;venes y a las familias de Queens.</p>
+            <p>Use estos datos cuando recomiende la donaci&oacute;n:</p>
+            <ul class="daf-details">
+              <li>Nombre legal: GUS Growth Unity &amp; Success, Inc.</li>
+              <li>EIN: 39-2462364</li>
+              <li>Direcci&oacute;n postal para cheques: GUS Growth Unity &amp; Success, Inc., 175-61 Hillside Ave, Suite 202, PMB 1005, Jamaica, NY 11432</li>
+              <li>Nota sugerida: General operating support (apoyo general), o el programa que usted elija</li>
+            </ul>
+            <p>Entre a la cuenta de su patrocinador, por ejemplo Fidelity Charitable, Schwab Charitable (ahora DAFgiving360), Vanguard Charitable u otro que usted use. B&uacute;squenos por nuestro EIN y luego recomiende la donaci&oacute;n. Por favor incluya PMB 1005 en los cheques enviados por correo para que su donaci&oacute;n nos llegue pronto.</p>
+            <p>Cuando env&iacute;e la recomendaci&oacute;n, escr&iacute;banos a <a href="mailto:info@guswithus.org">info@guswithus.org</a> para que estemos pendientes de su donaci&oacute;n y podamos agradecerle. Si su donaci&oacute;n es para un programa espec&iacute;fico, d&iacute;ganoslo en ese correo. Las donaciones desde un fondo asesorado por el donante reciben una carta de agradecimiento, no un recibo de impuestos, porque su patrocinador ya le entreg&oacute; el recibo cuando usted aport&oacute; al fondo. Estas donaciones no pueden usarse para boletos de eventos, cenas, rifas ni membres&iacute;as con beneficios.</p>
+            <p>En nuestro formulario de donaci&oacute;n, si su donativo &uacute;nico es de $1,000 o m&aacute;s, tambi&eacute;n puede elegir la opci&oacute;n "Donor-advised fund (DAF)" al pagar. Esa opci&oacute;n no tiene costo para GUS. Los cheques por correo sirven para cualquier cantidad.</p>
+            <h4>Done en un clic con DAF Direct</h4>
+            <p>Si su fondo est&aacute; con Fidelity Charitable, DAFgiving360 o BNY Mellon Charitable Gift Fund, puede usar el bot&oacute;n de arriba para recomendar una donaci&oacute;n a GUS Growth Unity &amp; Success, Inc. sin salir de esta p&aacute;gina. Su patrocinador revisa y env&iacute;a la donaci&oacute;n, y el 100% de una donaci&oacute;n aprobada llega a GUS.</p>
+            <p>Las donaciones a trav&eacute;s de un fondo asesorado por el donante reciben una carta de agradecimiento de GUS en lugar de un recibo de impuestos, porque el patrocinador del fondo proporciona el recibo.</p>
+          </details>
         </div>
         <!-- MORE WAYS TO GIVE ======================================
              Replace the two hrefs below with the real links:
@@ -1000,7 +1053,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
             Venmo
           </a>
           <small>Venmo appears as a payment choice in PayPal checkout (mobile). Card, Apple&nbsp;Pay &amp; Google&nbsp;Pay are built into the form above — with 0% fees, it's the way every dollar reaches GUS.</small>
-          <small><strong>Every gift is tax-deductible.</strong> Whichever way you give, a tax receipt is emailed to you automatically — GUS is a registered 501(c)(3), EIN 39-2462364. <span class="yearend">Gifts made by December 31 can count toward this year's taxes.</span></small>
+          <small><strong>Every gift is tax-deductible.</strong> Whichever way you give, a tax receipt is emailed to you automatically — GUS is a registered 501(c)(3), EIN 39-2462364. Gifts through a donor-advised fund get a thank you letter from GUS instead of a tax receipt, because the fund sponsor provides the receipt. <span class="yearend">Gifts made by December 31 can count toward this year's taxes.</span></small>
         </div>
       </div>
     </div>
@@ -1190,7 +1243,7 @@ footer.site a.gps-badge svg{flex:none;color:#F5B301}
       <p style="flex-basis:100%;line-height:1.7"><strong style="color:#AEC3DF">GUS With Us</strong> is the operating name of GUS Growth Unity &amp; Success, Inc., a New York not-for-profit corporation and registered 501(c)(3) public charity. guswithus.org is the official website of GUS Growth Unity &amp; Success, Inc.</p>
       <p style="flex-basis:100%;line-height:1.7">175-61 Hillside Avenue, Suite 202, Jamaica, NY 11432 · <a href="tel:+17187755050" style="color:#AEC3DF">(718)&nbsp;775-5050</a> · <a href="mailto:info@guswithus.org" style="color:#AEC3DF">info@guswithus.org</a> · EIN 39-2462364</p>
       <span>© <span class="cy">2026</span> GUS Growth Unity &amp; Success, Inc. All rights reserved.</span>
-      <span>Registered 501(c)(3) nonprofit · EIN 39-2462364 · Donations are tax-deductible as allowed by law · Tax receipts are emailed automatically for every gift.</span>
+      <span>Registered 501(c)(3) nonprofit · EIN 39-2462364 · Donations are tax-deductible as allowed by law · Tax receipts are emailed automatically for every gift. Gifts through a donor-advised fund get a thank you letter from GUS instead of a tax receipt, because the fund sponsor provides the receipt.</span>
     </div>
   </div>
 </footer>
